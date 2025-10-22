@@ -1,0 +1,19 @@
+{
+  "name": "converter-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "pnpm exec tsx src/main.ts",
+    "register_commands": "pnpm exec tsx src/script/register_commands.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.18.3",
+  "dependencies": {
+    "discord.js": "^14.23.2",
+    "tsx": "^4.20.6"
+  },
+  "type": "module"
+}
